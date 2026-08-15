@@ -1,0 +1,8 @@
+{
+  "category": "vision",
+  "name": "traffic-sign-recognition-demo",
+  "title": "Traffic Sign Recognition Demo",
+  "description": "Recognizes road traffic signs with an image classification demo.",
+  "stack": "Python, TensorFlow, Keras, Gradio",
+  "kind": "python"
+}
